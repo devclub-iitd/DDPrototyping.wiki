@@ -4,10 +4,10 @@ Welcome to the DDPrototyping wiki which contains all the updates and the timelin
 - Filesystems using MooseFS
 
 ** Overview of Cockroach DB
-The overview to run the Cockroach DB containers and two identical web app containers is present here.
+The overview to run the Cockroach DB containers and two identical web app containers is present [[https://github.com/devclub-iitd/DDPrototyping/wiki/Cockroach-DB][here]].
 
 ** Overview of MooseFS
-The overview to run the Moose FS part is here.
+The overview to run the Moose FS part is [[https://github.com/devclub-iitd/DDPrototyping/wiki/MooseFS][here]].
 
 ** Timeline
 | Date   | Work Assigned                                                       | Deliverables | Checklist                         |
