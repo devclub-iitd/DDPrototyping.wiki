@@ -1,0 +1,18 @@
+** Decoupled Storage Layer
+Welcome to the DDPrototyping wiki which contains all the updates and the timeline for the distributed storage SysAdmin project.
+- SQL databases using Cockroach DB
+- Filesystems using MooseFS
+
+** Overview of Cockroach DB
+The overview to run the Cockroach DB containers and two identical web app containers is present here.
+
+** Overview of MooseFS
+The overview to run the Moose FS part is here.
+
+** Timeline
+| Date   | Work Assigned                                                       | Deliverables | Checklist                         |
+|--------+---------------------------------------------------------------------+--------------+-----------------------------------|
+| Feb 7  | Mentoring organizations can begin submitting applications to Google | Feb 7        | Mentor                            |
+| Feb 21 | Org app deadline                                                    | Feb 7        | Mentoring organizations           |
+| Apr 19 | Contributor applications due                                        | Feb 7        | Mentoring organizations can       |
+
