@@ -1,1 +1,1 @@
-Welcome to the DDPrototyping wiki!
+Welcome to the Cockroach DB page!
