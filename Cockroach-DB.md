@@ -9,7 +9,7 @@ Welcome to the Cockroach DB page!
 3) Run `docker-compose build` followed by `docker-compose up` in the above format on the 5 docker-compose files in 'example-app-python-django' directory to start the CockroachDB Cluster of 3 containers and two identical Django web apps in separate containers.
 
 **Note**: For the first time setup, run the below four commands:
-1) `docker network create -d bridge --subnet=192.168.0.0/24 roachnet` with subnet set to range of ip addresses of VMs.
+1) `docker network create -d bridge --subnet=172.16.238.0/24 roachnet` with subnet set to range of ip addresses of VMs.
 2) `docker volume create roach1` and similarly for roach2 and roach3 on the VM they are.
 3) `docker exec -it roach1 ./cockroach init --insecure` on the VM with roach1 after doing the docker compose up on roach1, 2 and 3.
 
